@@ -1,0 +1,15 @@
+{
+  "name": "smys",
+  "description": "Strength training programs in Claude, from SMYS.",
+  "owner": {
+    "name": "SMYS",
+    "url": "https://showmeyoursheet.com"
+  },
+  "plugins": [
+    {
+      "name": "smys",
+      "source": "./",
+      "description": "Write, change and follow strength training programs, and log what you lift, in SMYS."
+    }
+  ]
+}

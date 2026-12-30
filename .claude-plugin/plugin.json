@@ -1,0 +1,25 @@
+{
+  "name": "smys",
+  "displayName": "SMYS",
+  "version": "1.0.0",
+  "description": "Write, change and follow strength training programs, and log what you lift, in SMYS.",
+  "author": {
+    "name": "SMYS",
+    "url": "https://showmeyoursheet.com"
+  },
+  "homepage": "https://showmeyoursheet.com",
+  "repository": "https://github.com/xantrac/smys-claude-plugin",
+  "documentationUrl": "https://showmeyoursheet.com/connect",
+  "supportUrl": "https://showmeyoursheet.com/connect#help",
+  "privacyPolicyUrl": "https://showmeyoursheet.com/privacy",
+  "termsOfServiceUrl": "https://showmeyoursheet.com/terms",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "strength training",
+    "workout",
+    "programs",
+    "coaching",
+    "fitness"
+  ]
+}
