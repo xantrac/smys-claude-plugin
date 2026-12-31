@@ -24,7 +24,7 @@ Don't ask for medical history. If they mention pain, an injury or a condition, s
 ## 2. Draft it
 
 - Look up all the exercises at once with `search_exercises`. A program can only have exercises from that list. If one isn't there, offer the closest match.
-- Give each exercise its sets, its amount and how hard to go: `effort_percent` for a percentage of their best, or style `rpe` with `target_rpe`. Plans don't have a field for the weight, so if they want one written down, put it in the exercise's `notes`.
+- Give each exercise its sets, its amount and how hard to go: `effort_percent` for a percentage of their best, or style `rpe` with `target_rpe`. Give a `weight` only when they name one or their log shows it; without it, training starts from what they lifted last time. In a complex, each lift has its own.
 - Make the weeks progress in a way you can explain in one sentence, with an easier week when the program is long enough to need it.
 - Put moves that open every session in the program's `warm_up`, not in each day.
 
